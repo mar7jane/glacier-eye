@@ -134,6 +134,4 @@ Every pixel of the eye is computed in shaders, Python only moves it. NumPy and O
 
 ## Credits
 
-The idea was inspired by [Crimson Eye](https://github.com/liamk900/crimson-eye). The code is written from scratch.
-
 Released under the [MIT license](LICENSE).
