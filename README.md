@@ -13,7 +13,7 @@
 
 </div>
 
-The eye is drawn as a realistic one first, then rebuilt from small ASCII symbols. Everything runs in real time in Python, ModernGL shaders and pygame-ce, at 120 FPS in 2560×1440 on a laptop GPU.
+The eye is drawn as a realistic one first, then rebuilt from small ASCII symbols. Everything runs in real time in Python, ModernGL shaders and pygame-ce, at 120 FPS in 2560×1440.
 
 ## Look into the pupil
 
@@ -64,7 +64,7 @@ Leave out `--fullscreen` to start in a window. If `py` picks an older Python, na
 
 ## Performance
 
-One frame is drawn per monitor refresh. Measured on a Core i5-11400H and GeForce RTX 3050 Laptop with a 120 Hz monitor:
+One frame is drawn per monitor refresh. Measured on a Core i5-11400H and GeForce RTX 3050:
 
 | Mode | Average FPS | 1% low | Longest frame |
 | --- | --- | --- | --- |
